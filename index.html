@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Order summary card</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-image: url(images/pattern-background-desktop.svg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      text-align: center;
+    }
+    main{
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+    }
+
+    .container {
+      position: relative;
+      top: 30px;
+      width: 300px;
+      height: 450px;
+      border-radius: 20px;
+      background-color: rgb(253, 246, 246);
+    }
+
+    img {
+      width: 100%;
+      border-radius: 20px 20px 0px 0px;
+    }
+
+    h1 {
+      padding-top: 10px;
+    }
+
+    p {
+      padding-top: 10px;
+    }
+
+    .price img {
+      width: 50px;
+      position: absolute;
+      left: 10px;
+    }
+
+    .price {
+      position: relative;
+      left: 30px;
+      display: flex;
+      flex-direction: row;
+      width: 220px;
+      height: 50px;
+      border-radius: 20px;
+      top: 20px;
+      background-color: rgb(236, 236, 241);
+      padding: 10px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .pro {
+      margin-top: 40px;
+    }
+
+    .pro a {
+      text-decoration: none;
+      color: whitesmoke;
+      background-color: blue;
+      padding: 10px 50px;
+      border-radius: 10px;
+    }
+
+    .can {
+      margin-top: 20px;
+    }
+
+    .can a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="container">
+      <img src="images/illustration-hero.svg" alt="no image">
+      <div class="content">
+        <h1>Order summary</h1>
+        <p>You can now Listen to millions of songs,audiobooks and podcasts on device anywhere you like!</p>
+      </div>
+      <div class="price">
+        <img src="images/icon-music.svg" alt="no image">
+        <pre>
+       <b> Annual price </b>
+        $59.99/year
+      </pre>
+        <a href="">Change</a>
+      </div>
+      <div class="pro">
+        <a href="">Proceed to Payment</a>
+      </div>
+      <div class="can">
+        <a href="">Cancel Order</a>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
